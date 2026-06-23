@@ -18,7 +18,7 @@ import DefaultStackBlock from '@/components/ui/DefaultStackBlock.vue';
                         <p class="w-fit font-mono font-medium text-xl">
                             <span class="text-[#9ece6a]">Nekoryn</span>@<span class="text-[#9ece6a]">developer</span>
                         </p>
-                        <p class="text-xl font-bold">--------------------------------</p>
+                        <p class="text-xl font-bold">----------------------------</p>
                         
                         <DefaultNekofetchBlock>
                             <template #sectName>Name:</template>
