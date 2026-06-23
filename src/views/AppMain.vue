@@ -5,7 +5,7 @@ import DefaultStackBlock from '@/components/ui/DefaultStackBlock.vue';
 </script>
 
 <template>
-    <main class="bg-[#414868] border-4 border-[#565f89] p-4 w-fit rounded-2xl flex flex-col gap-2 md:gap-4 mx-auto my-20">
+    <main class="bg-[#414868] border-4 border-[#565f89] p-4 w-fit rounded-2xl flex flex-col gap-4 md:gap-10 mx-auto my-20">
         <DefaultBlock>
             <template #header>
                 // Main info
