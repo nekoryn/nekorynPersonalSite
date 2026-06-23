@@ -116,28 +116,28 @@ import DefaultStackBlock from '@/components/ui/DefaultStackBlock.vue';
                             <h3 class="font-mono">/// Leanly</h3>
                         </div>
                         <div class="mt-4 flex flex-col gap-4">
-                            <div class="bg-[#c0caf5] text-[#484c5d] font-medium rounded-xl p-2 flex flex-col gap-2">
+                            <div class="bg-[#e0af68] text-[#564327] border-4 font-medium rounded-xl p-2 flex flex-col gap-2">
                                 <h4 class="font-semibold"># Description</h4>
                                 <p>Мой первый серьезный full-stack проект. Это адаптивное фитнес-приложение для удобного поддержания формы, контроля калорийности и трекинга веса. Написано с нуля: от кастомных схем базы данных до фронтенда на Vue 3. Под капотом — чистая слоёная архитектура (Controller-Service-Repository), жесткая типизация на TypeScript и авторизация через JWT.</p>
                             </div>
-                            <div class="bg-[#c0caf5] text-[#484c5d] font-medium rounded-xl p-2 flex flex-col gap-2 w-fit">
+                            <div class="bg-[#ff9e64] text-[#51301d] border-4 font-medium rounded-xl p-2 flex flex-col gap-2 w-fit">
                                 <h4 class="font-semibold"># Usefull links</h4>
                                 <div class="flex gap-2 justify-between">
                                     <p>Frontend repo:</p> 
 
-                                    <a class="text-[#b53b52] font-bold underline underline-offset-4 hover:text-[#3d59a1] transition-colors duration-200"
+                                    <a class="text-[#211108] font-extrabold underline underline-offset-4 hover:text-[#9a3346] transition-colors duration-200"
                                     href="https://github.com/nekoryn/leanly-FitApp" target="_blank">клик!</a>
                                 </div>
                                 <div class="flex gap-2 justify-between">
                                     <p>Backend repo:</p> 
 
-                                    <a class="text-[#b53b52] font-bold underline underline-offset-4 hover:text-[#3d59a1] transition-colors duration-200"
+                                    <a class="text-[#211108] font-extrabold underline underline-offset-4 hover:text-[#9a3346] transition-colors duration-200"
                                     href="https://github.com/nekoryn/LeanlyBack" target="_blank">клик!</a>
                                 </div>
                                 <div class="flex gap-2 justify-between">
                                     <p>Live demo:</p> 
 
-                                    <a class="text-[#b53b52] font-bold underline underline-offset-4 hover:text-[#3d59a1] transition-colors duration-200"
+                                    <a class="text-[#211108] font-extrabold underline underline-offset-4 hover:text-[#9a3346] transition-colors duration-200"
                                     href="https://leanly-mu.vercel.app/" target="_blank">клик!</a>
                                 </div>
                             </div>
